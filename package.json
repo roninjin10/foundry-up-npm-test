@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "cat foundryUp.sh | bash && source /vercel/.bashrc && forge build && next build",
+    "build": "bash foundryUp.sh && \"${FOUNDRY_DIR:-$HOME/.foundry}/bin/forge\" build && next build",
     "start": "next start",
     "lint": "next lint"
   },

@@ -208,6 +208,7 @@
   }
 
   .description a {
+    pointer-events: auto;
     padding: 1rem;
   }
 
